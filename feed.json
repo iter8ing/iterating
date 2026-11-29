@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/special/",
+            "url": "https://iterating.com/special/",
+            "title": "Special",
+            "summary": "Let me ask you a question. Where do you stand on&hellip;",
+            "content_html": "<p>Let me ask you a question.</p>\n<p>Where do you stand on those heartfelt news stories about some gal agreeing to go to some school dance with a very special guy.</p>\n<p>It gets such headlines and views and everyone just does a yippy skippy dance.</p>\n<p>But I don't know, man.</p>\n<p>Seems kind of something.</p>\n<p>Cruel?</p>\n<p>Mean?</p>\n<p>Insincere?</p>\n<p>Maybe I'm just a <span style=\"text-decoration: line-through;\">hater</span> vehement disliker.</p>\n<p>Maybe she's got a heart of gold.</p>\n<p>But is the special guy in on it?</p>\n<p>Or does he believe?</p>\n<p>Something about it always seemed, off.</p>\n<p>Am I overthinking it?</p>\n<p>Maybe he thinks he's doing her the favor?</p>\n<p>I guess I should stop writing.</p>\n<p>At least today.</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-29T13:27:05-05:00",
+            "date_modified": "2026-11-29T13:27:05-05:00"
+        },
+        {
             "id": "https://iterating.com/ever-after-happily/",
             "url": "https://iterating.com/ever-after-happily/",
             "title": "Ever After, Happily",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-11-20T10:28:58-05:00",
             "date_modified": "2026-11-20T10:32:14-05:00"
-        },
-        {
-            "id": "https://iterating.com/keep-it-stupid-simple/",
-            "url": "https://iterating.com/keep-it-stupid-simple/",
-            "title": "Keep It Stupid Simple",
-            "summary": "Simplicity. Can be easily made complex. Resist the urge. There's usually&hellip;",
-            "content_html": "<p>Simplicity.</p>\n<p>Can be easily made complex.</p>\n<p>Resist the urge.</p>\n<p>There's usually a simple answer.</p>\n<p>Quite simple.</p>\n<p>Stupidly obviously simple.</p>\n<p>Don't overcomplicate.</p>\n<p>Oversimplify.</p>\n<p>Smart move.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-11-19T11:58:58-05:00",
-            "date_modified": "2026-11-19T11:58:58-05:00"
         }
     ]
 }

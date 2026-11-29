@@ -3,12 +3,48 @@
     <title>Iterating</title>
     <link href="https://iterating.com/feed.xml" rel="self" />
     <link href="https://iterating.com" />
-    <updated>2026-11-28T13:58:51-05:00</updated>
+    <updated>2026-11-29T13:27:05-05:00</updated>
     <author>
         <name>𖤂</name>
     </author>
     <id>https://iterating.com</id>
 
+    <entry>
+        <title>Special</title>
+        <author>
+            <name>𖤂</name>
+        </author>
+        <link href="https://iterating.com/special/"/>
+        <id>https://iterating.com/special/</id>
+
+        <updated>2026-11-29T13:27:05-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Let me ask you a question. Where do you stand on&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Let me ask you a question.</p>
+<p>Where do you stand on those heartfelt news stories about some gal agreeing to go to some school dance with a very special guy.</p>
+<p>It gets such headlines and views and everyone just does a yippy skippy dance.</p>
+<p>But I don't know, man.</p>
+<p>Seems kind of something.</p>
+<p>Cruel?</p>
+<p>Mean?</p>
+<p>Insincere?</p>
+<p>Maybe I'm just a <span style="text-decoration: line-through;">hater</span> vehement disliker.</p>
+<p>Maybe she's got a heart of gold.</p>
+<p>But is the special guy in on it?</p>
+<p>Or does he believe?</p>
+<p>Something about it always seemed, off.</p>
+<p>Am I overthinking it?</p>
+<p>Maybe he thinks he's doing her the favor?</p>
+<p>I guess I should stop writing.</p>
+<p>At least today.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Ever After, Happily</title>
         <author>
@@ -428,34 +464,6 @@
 <p>The point isn't really becoming a "success."</p>
 <p>It's whether or not you picked something productive to do with your hands.</p>
 <p>And spent a lifetime perfecting it.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Keep It Stupid Simple</title>
-        <author>
-            <name>𖤂</name>
-        </author>
-        <link href="https://iterating.com/keep-it-stupid-simple/"/>
-        <id>https://iterating.com/keep-it-stupid-simple/</id>
-
-        <updated>2026-11-19T11:58:58-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Simplicity. Can be easily made complex. Resist the urge. There's usually&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Simplicity.</p>
-<p>Can be easily made complex.</p>
-<p>Resist the urge.</p>
-<p>There's usually a simple answer.</p>
-<p>Quite simple.</p>
-<p>Stupidly obviously simple.</p>
-<p>Don't overcomplicate.</p>
-<p>Oversimplify.</p>
-<p>Smart move.</p>
             ]]>
         </content>
     </entry>
