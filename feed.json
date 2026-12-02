@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/universe-al/",
+            "url": "https://iterating.com/universe-al/",
+            "title": "Universe AL",
+            "summary": "The body is a universe. 200 mitochondria in a cell. Or&hellip;",
+            "content_html": "<p>The body is a universe.</p>\n<p>200 mitochondria in a cell.</p>\n<p>Or something like that.</p>\n<p>What I'm saying is we're huge.</p>\n<p>To the small things inside of us.</p>\n<p>Imagine a paper pusher Mito living inside you.</p>\n<p>Just trying to make ends meet.</p>\n<p>I wonder if you just wiggled your hips a bit if moneychondria would drop on Mito's lap.</p>\n<p>Or whatever they need.</p>\n<p>We are universes.</p>\n<p>And our universe is in a constant defense state.</p>\n<p>Fending off all sorts of things who mean you harm.</p>\n<p>Even yourself, at times.</p>\n<p>What would a universe at peace look like?</p>\n<p>And would that be a good thing?</p>\n<p>Would it make your universe strong or weak?</p>\n<p>Scale is a humbling measure.</p>\n<p>Do you know how small the things in phones get?</p>\n<p>Do you know how big the known universe is?</p>\n<p>Me neither.</p>\n<p>But its small and big.</p>\n<p>We are small and big.</p>\n<p>Take care of your Mitos and his known universe.</p>\n<p>It's the only one he's got.</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-02T11:55:45-05:00",
+            "date_modified": "2026-12-02T11:55:45-05:00"
+        },
+        {
             "id": "https://iterating.com/somewhere-in-the-middle-of-america/",
             "url": "https://iterating.com/somewhere-in-the-middle-of-america/",
             "title": "Somewhere In The Middle of America",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-11-25T11:17:01-05:00",
             "date_modified": "2026-11-25T11:17:01-05:00"
-        },
-        {
-            "id": "https://iterating.com/nutritional-information/",
-            "url": "https://iterating.com/nutritional-information/",
-            "title": "Nutritional Information",
-            "summary": "Today is one of those musings that's really just me projecting.",
-            "content_html": "<p>Today is one of those musings that's really just me projecting.</p>\n<p>You need to control what you consume better.</p>\n<p>You're doing a better job food wise.</p>\n<p>But I'm talking information.</p>\n<p>Input curation.</p>\n<p>The algorithm punishes as much as it rewards.</p>\n<p>I suppose ai could help you curate.</p>\n<p>But why not try yourself.</p>\n<p>If you're sitting through something that is not providing education, entertainment, and/or enlightenment, maybe it's time to eliminate.</p>\n<p>Even if it means the best musings column on the internet.</p>\n<p>💻</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-11-24T11:12:37-05:00",
-            "date_modified": "2026-11-24T11:12:37-05:00"
         }
     ]
 }
