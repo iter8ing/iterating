@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/game-time-2/",
+            "url": "https://iterating.com/game-time-2/",
+            "title": "Game Time",
+            "summary": "The quality of musings has diminished for a bit. Whilst I&hellip;",
+            "content_html": "<p>The quality of musings has diminished for a bit.</p>\n<p>Whilst I goeth through what I'm goething through.</p>\n<p><em>A bit before that.</em></p>\n<p>It's difficult to muse when you're in a bit of a funk, but I'm alright.</p>\n<p>I've been thinking about lifespans.</p>\n<p>Reading some list of who we lost this year.</p>\n<p>And what struck me was the age differences.</p>\n<p>Some got to triple.</p>\n<p>Some far less.</p>\n<p>I know this is not a profound idea.</p>\n<p>But some people live over a hundred years.</p>\n<p>And some do not make it to one.</p>\n<p>And I think, did some less than ones live greater than the century folks?</p>\n<p>So beloved.</p>\n<p>So cherished.</p>\n<p>So remembered.</p>\n<p>Right now, I'm going for distance.</p>\n<p>Long distance living.</p>\n<p>Distance in this case meaning duration.</p>\n<p>To play the long game implies a game that is long.</p>\n<p>I want to go from old(ish) to just old.</p>\n<p>Had I always had this attitude, I might have taken it a bit more easy on my form.</p>\n<p>But some lessons are taught harder than others.</p>\n<p>To everyone who has walked the earth.</p>\n<p>And to those who couldn't.</p>\n<p>And to the longest game.</p>\n<p>The game of life.</p>\n<p>May we all win.</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-07T12:33:14-05:00",
+            "date_modified": "2026-12-07T12:33:14-05:00"
+        },
+        {
             "id": "https://iterating.com/god-almighty-baby/",
             "url": "https://iterating.com/god-almighty-baby/",
             "title": "God Almighty, Baby",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-11-29T15:07:32-05:00",
             "date_modified": "2026-11-30T14:00:18-05:00"
-        },
-        {
-            "id": "https://iterating.com/special/",
-            "url": "https://iterating.com/special/",
-            "title": "Special",
-            "summary": "Let me ask you a question. Where do you stand on&hellip;",
-            "content_html": "<p>Let me ask you a question.</p>\n<p>Where do you stand on those heartfelt news stories about some gal agreeing to go to some school dance with a very special guy.</p>\n<p>It gets such headlines and views and everyone just does a yippy skippy dance.</p>\n<p>But I don't know, man.</p>\n<p>Seems kind of something.</p>\n<p>Cruel?</p>\n<p>Mean?</p>\n<p>Insincere?</p>\n<p>Maybe I'm just a <span style=\"text-decoration: line-through;\">hater</span> vehement disliker.</p>\n<p>Maybe she's got a heart of gold.</p>\n<p>But is the special guy in on it?</p>\n<p>Or does he believe?</p>\n<p>Something about it always seemed, off.</p>\n<p>Am I overthinking it?</p>\n<p>Maybe he thinks he's doing her the favor?</p>\n<p>I guess I should stop writing.</p>\n<p>At least today.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-11-29T13:27:05-05:00",
-            "date_modified": "2026-11-29T13:27:05-05:00"
         }
     ]
 }
