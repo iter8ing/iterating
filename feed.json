@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/arm-talent/",
+            "url": "https://iterating.com/arm-talent/",
+            "title": "Arm Talent",
+            "summary": "I wish I could tell you I was some kind of&hellip;",
+            "content_html": "<p>I wish I could tell you I was some kind of wunderkind.</p>\n<p>But I wasn't.</p>\n<p>My parents wanted so badly for me to be.</p>\n<p>But I was a kid.</p>\n<p>Who just wanted to be a kid.</p>\n<p>I knew I was special.</p>\n<p>I didn't need old people to tell me that.</p>\n<p>I was (am) different.</p>\n<p>And so I say to you, same person or different:</p>\n<p>Go out there and be you.</p>\n<p>We all want to be the starting quarterback.</p>\n<p>But if we had more left guards in the world, the world would be better.</p>\n<p>Ya'll know I can throw a ball over them mountains.</p>\n<p>🏔</p>\n<p>I just don't need to take any more hits.</p>\n<p>I guess a remedy to lack of quality musings is quantity musings.</p>\n<p>Quantity to counteract quality (or lack thereof).</p>\n<p>Probably not the best remedy but hey, it's a start.</p>\n<p> </p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-07T16:02:41-05:00",
+            "date_modified": "2026-12-07T16:02:41-05:00"
+        },
+        {
             "id": "https://iterating.com/game-time-2/",
             "url": "https://iterating.com/game-time-2/",
             "title": "Game Time",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-11-30T13:58:38-05:00",
             "date_modified": "2026-11-30T14:02:19-05:00"
-        },
-        {
-            "id": "https://iterating.com/healing-potions/",
-            "url": "https://iterating.com/healing-potions/",
-            "title": "Healing Potions",
-            "summary": "I can't end it on that last musing. Not today. Not&hellip;",
-            "content_html": "<p>I can't end it on that last musing.</p>\n<p>Not today.</p>\n<p>Not any day.</p>\n<p>So here I am.</p>\n<p>Back to the column of musings.</p>\n<p>Of positivity!</p>\n<p>Listen, you're doing it all wrong.</p>\n<p>Truly.</p>\n<p>All backarsewards.</p>\n<p>But what do I know?</p>\n<p>I just got lucky.</p>\n<p>A whole lot of times.</p>\n<p>Hopefully, a whole lot more.</p>\n<p>I like to think I've achieved Actualization.</p>\n<p>But really, like all of us, I'm just iterating to it.</p>\n<p>11,000 iterations.</p>\n<p>Should be enough.</p>\n<p>To give me a general idea.</p>\n<p>I hope you had a great GivingThanks.</p>\n<p>I sure did.</p>\n<p>You know, the world doesn't revolve around you.</p>\n<p>It can seem that way.</p>\n<p>You're in a FPS game without the S part.</p>\n<p>I hope.</p>\n<p>So pay attention to your health meter.</p>\n<p>Hit points.</p>\n<p>Life bar.</p>\n<p>Keep that sheet green and long.</p>\n<p>Like a lawn in Hank Hill's dreams.</p>\n<p>And remember, I'm here rooting for you.</p>\n<p>And I don't even know who you are.</p>\n<p>Maybe I do.</p>\n<p>I got my suspicions.</p>\n<p>But I am rooting for you.</p>\n<p>To find your way.</p>\n<p>To the best Christmas ever.</p>\n<p>And beyond.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-11-29T15:07:32-05:00",
-            "date_modified": "2026-11-30T14:00:18-05:00"
         }
     ]
 }
