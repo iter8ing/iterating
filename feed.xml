@@ -3,12 +3,48 @@
     <title>Iterating</title>
     <link href="https://iterating.com/feed.xml" rel="self" />
     <link href="https://iterating.com" />
-    <updated>2026-12-13T11:47:07-05:00</updated>
+    <updated>2026-12-14T11:30:35-05:00</updated>
     <author>
         <name>𖤂</name>
     </author>
     <id>https://iterating.com</id>
 
+    <entry>
+        <title>Two Kansas Cities, Right Next To Each Other</title>
+        <author>
+            <name>𖤂</name>
+        </author>
+        <link href="https://iterating.com/two-kansas-cities-right-next-to-each-other/"/>
+        <id>https://iterating.com/two-kansas-cities-right-next-to-each-other/</id>
+
+        <updated>2026-12-14T11:30:35-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    What's the capital of Kansas? Topeka. Topeka, Kansas. Did you know&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>What's the capital of Kansas?</p>
+<p>Topeka.</p>
+<p>Topeka, Kansas.</p>
+<p>Did you know that?</p>
+<p>Before I told you.</p>
+<p>C'mon.</p>
+<p>Don't lie.</p>
+<p>You knew Topeka?</p>
+<p>Impressive.</p>
+<p>I had to look it up.</p>
+<p>Probably knew it years ago.</p>
+<p>When I thought such things mattered.</p>
+<p><em>Memorization.</em></p>
+<p>They do, they really do matter, just not for a good grade.</p>
+<p>For general knowledge.</p>
+<p>The capital city of Kansas is Topeka.</p>
+<p>And people say you get nothing out of a musings column.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Can You Spare A Time?</title>
         <author>
@@ -437,40 +473,6 @@
 <p>And to the longest game.</p>
 <p>The game of life.</p>
 <p>May we all win.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>God Almighty, Baby</title>
-        <author>
-            <name>𖤂</name>
-        </author>
-        <link href="https://iterating.com/god-almighty-baby/"/>
-        <id>https://iterating.com/god-almighty-baby/</id>
-
-        <updated>2026-12-06T13:10:23-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    I like all genres of music. Most of them. But there's&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I like all genres of music.</p>
-<p><em> Most of them.</em></p>
-<p>But there's something about country music.</p>
-<p>And it's gotten popish over the years.</p>
-<p>It's got almost rappish.</p>
-<p>But true country music got you feeling things you never felt.</p>
-<p>About a life you never lived.</p>
-<p>Art is like that.</p>
-<p>I think it's relatable.</p>
-<p>Not always on the button.</p>
-<p>But struggles are relatable.</p>
-<p>So give it a listen, if you don't already.</p>
-<p>If I still romanticize an area in our country, it would be the South.</p>
-<p>And the Mountain West.</p>
-<p>Probably because my roots.</p>
             ]]>
         </content>
     </entry>
