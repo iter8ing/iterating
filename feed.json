@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/heavy-metal/",
+            "url": "https://iterating.com/heavy-metal/",
+            "title": "Heavy Metal",
+            "summary": "Listen. Main eventing Madison Square Garden. Steel cage match. I'm on&hellip;",
+            "content_html": "<p>Listen.</p>\n<p>Main eventing Madison Square Garden.</p>\n<p>Steel cage match.</p>\n<p>I'm on the top of the cage, a la, Superfly.</p>\n<p>🤟</p>\n<p>Ready to fly.</p>\n<p>But I decide to just climb down outside the cage.</p>\n<p>To a mixed reaction.</p>\n<p><em>Boo!</em></p>\n<p>Exiting the cage was a way to win back in the day.</p>\n<p>But it's not anymore.</p>\n<p>I don't think.</p>\n<p>You gotta win <em>in</em> the steel cage.</p>\n<p>The steel cage is the great equalizer.</p>\n<p>It makes the fight fair.</p>\n<p>Nowhere to run for those inside.</p>\n<p>No outside interference.</p>\n<p>Usually reserved for the final match of the feud.</p>\n<p>The way to end it.</p>\n<p>The Octagon is also a steel cage.</p>\n<p>The mind.</p>\n<p>The body.</p>\n<p>Did you know:</p>\n<p>That if the barbed wire fence points outwards at the top, it's meant to keep people out.</p>\n<p>If it's angled inward, it's meant to keep people in.</p>\n<p>Prisons, angled in.</p>\n<p>Top secret stuff, angled out.</p>\n<p>Is your steel cage angled in or out?</p>\n<p>|||||</p>\n<p> </p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-15T13:15:00-05:00",
+            "date_modified": "2026-12-15T13:16:57-05:00"
+        },
+        {
             "id": "https://iterating.com/two-kansas-cities-right-next-to-each-other/",
             "url": "https://iterating.com/two-kansas-cities-right-next-to-each-other/",
             "title": "Two Kansas Cities, Right Next To Each Other",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-07T16:02:41-05:00",
             "date_modified": "2026-12-07T16:02:41-05:00"
-        },
-        {
-            "id": "https://iterating.com/game-time-2/",
-            "url": "https://iterating.com/game-time-2/",
-            "title": "Game Time",
-            "summary": "The quality of musings has diminished for a bit. Whilst I&hellip;",
-            "content_html": "<p>The quality of musings has diminished for a bit.</p>\n<p>Whilst I goeth through what I'm goething through.</p>\n<p><em>A bit before that.</em></p>\n<p>It's difficult to muse when you're in a bit of a funk, but I'm alright.</p>\n<p>I've been thinking about lifespans.</p>\n<p>Reading some list of who we lost this year.</p>\n<p>And what struck me was the age differences.</p>\n<p>Some got to triple.</p>\n<p>Some far less.</p>\n<p>I know this is not a profound idea.</p>\n<p>But some people live over a hundred years.</p>\n<p>And some do not make it to one.</p>\n<p>And I think, did some less than ones live greater than the century folks?</p>\n<p>So beloved.</p>\n<p>So cherished.</p>\n<p>So remembered.</p>\n<p>Right now, I'm going for distance.</p>\n<p>Long distance living.</p>\n<p>Distance in this case meaning duration.</p>\n<p>To play the long game implies a game that is long.</p>\n<p>I want to go from old(ish) to just old.</p>\n<p>Had I always had this attitude, I might have taken it a bit more easy on my form.</p>\n<p>But some lessons are taught harder than others.</p>\n<p>To everyone who has walked the earth.</p>\n<p>And to those who couldn't.</p>\n<p>And to the longest game.</p>\n<p>The game of life.</p>\n<p>May we all win.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-07T12:33:14-05:00",
-            "date_modified": "2026-12-07T12:33:14-05:00"
         }
     ]
 }
