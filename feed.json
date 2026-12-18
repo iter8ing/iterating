@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/dancing-in-the-dark/",
+            "url": "https://iterating.com/dancing-in-the-dark/",
+            "title": "Dancing In The Dark",
+            "summary": "I don't know what to write about today. So I will&hellip;",
+            "content_html": "<p>I don't know what to write about today.</p>\n<p>So I will tell you a story.</p>\n<p>It's just that I don't know which story to tell.</p>\n<p>Should it be a happy story?</p>\n<p>Or a sad one?</p>\n<p>Or somewhere in between?</p>\n<p>Should it be true?</p>\n<p>Or made up?</p>\n<p>Or somewhere in between?</p>\n<p>Should it be fantastic?</p>\n<p>Full of impossible things?</p>\n<p>Or just mundane?</p>\n<p>Full of everyday things?</p>\n<p>Of course, this is the story of us.</p>\n<p>You and me.</p>\n<p>Remember when you used to believe in something?</p>\n<p>I hope you can because you still do.</p>\n<p>Do you know that some atheists pray?</p>\n<p>Imagine where life put them to do so.</p>\n<p>Do you pray in only good times?</p>\n<p>Or in only bad?</p>\n<p>Do you pray at all?</p>\n<p>I bet, if you kept describing yourself and your past, you could narrow it down to one.</p>\n<p>To just you.</p>\n<p>Who has lived like you.</p>\n<p>Sure, there'd be a lot of overlaps with others, but if you keep telling, there'd be a point where your story is truly unique.</p>\n<p>One of one.</p>\n<p>So that's my story.</p>\n<p>And I'm sticking to it.</p>\n<p> </p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-18T13:00:45-05:00",
+            "date_modified": "2026-12-18T13:00:45-05:00"
+        },
+        {
             "id": "https://iterating.com/and-the-crowd-goes-mild/",
             "url": "https://iterating.com/and-the-crowd-goes-mild/",
             "title": "And The Crowd Goes Mild",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-10T12:07:37-05:00",
             "date_modified": "2026-12-10T12:08:40-05:00"
-        },
-        {
-            "id": "https://iterating.com/first-floor-principles/",
-            "url": "https://iterating.com/first-floor-principles/",
-            "title": "First Floor Principles",
-            "summary": "Everybody is going through something. Isn't that right? I think that's&hellip;",
-            "content_html": "<p>Everybody is going through something.</p>\n<p>Isn't that right?</p>\n<p>I think that's right.</p>\n<p>Everyone you know is going through something.</p>\n<p>I don't say that to sadden you because this is not a sad musings column.</p>\n<p>I say it to say:</p>\n<p>Get over yourself.</p>\n<p>That there are ranges to this going through something.</p>\n<p>And if you're in the top half, top quarter, ok, you can get under yourself.</p>\n<p>The rest of you (us?), calm down.</p>\n<p>Be good.</p>\n<p>Life is not perfect.</p>\n<p>So what?</p>\n<p>If life were perfect, you'd be suspicious.</p>\n<p>I want you today to focus on people who might otherwise be invisible to you as you race through your day.</p>\n<p>Those truly going through something.</p>\n<p>Show me how kind you can be.</p>\n<p>And tell me how that makes you feel.</p>\n<p>And if you are truly going through something big, I'm sorry.</p>\n<p>I see you.</p>\n<p>It's hard to be iterating to actualization when you're stuck on the first floor.</p>\n<p><em>Elevator broken?</em></p>\n<p>I think it was Steve Jobs who said your life's dots connect only when looking back.</p>\n<p>I see that now.</p>\n<p>This happened that led to that.</p>\n<p>Which led to this.</p>\n<p>Which led to that.</p>\n<p>Please look for the silver linings.</p>\n<p>They are always there.</p>\n<p>And have strength and honor in what you're going through right now.</p>\n<p>From the ground up.</p>\n<p><em>From the ground up.</em></p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-09T11:52:12-05:00",
-            "date_modified": "2026-12-09T11:52:12-05:00"
         }
     ]
 }
