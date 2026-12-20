@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/can-you-play-it-again/",
+            "url": "https://iterating.com/can-you-play-it-again/",
+            "title": "Can You Play It Again?",
+            "summary": "They say history doesn't repeat itself, but it does rhyme. I&hellip;",
+            "content_html": "<p>They say history doesn't repeat itself, but it does rhyme.</p>\n<p>I think that's just a fancy saying to make you sound smart(ish).</p>\n<p>History absolutely repeats itself.</p>\n<p>It does also rhyme.</p>\n<p>Life has found me in a bit of a perfect circle.</p>\n<p>A return to ground roots.</p>\n<p>I'm familiar with it because I've done this before.</p>\n<p><em>On repeat.</em></p>\n<p>Full circle moments.</p>\n<p>A return to where it all began.</p>\n<p>Not only rhyming.</p>\n<p>But on repeat.</p>\n<p>It's not bad, it's more a return to first principles.</p>\n<p>A reminder of how we can always start anew.</p>\n<p>How should an old(ish) curmudgeon take care of himself at an advanced(ish) age?</p>\n<p>History is made.</p>\n<p>Every day if you think about it.</p>\n<p>Do we learn from it?</p>\n<p>Maybe the current generation does.</p>\n<p>But then the next comes around...</p>\n<p>Like a round piece of vinyl.</p>\n<p>And spins the same track.</p>\n<p>Records are made to be broken.</p>\n<p>But sometimes we got to play the hits.</p>\n<p>🔁</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-19T22:08:49-05:00",
+            "date_modified": "2026-12-19T22:08:49-05:00"
+        },
+        {
             "id": "https://iterating.com/dancing-in-the-dark/",
             "url": "https://iterating.com/dancing-in-the-dark/",
             "title": "Dancing In The Dark",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-11T11:39:04-05:00",
             "date_modified": "2026-12-11T11:44:49-05:00"
-        },
-        {
-            "id": "https://iterating.com/there-but-for-the-grace-of-god/",
-            "url": "https://iterating.com/there-but-for-the-grace-of-god/",
-            "title": "There But For The Grace Of God",
-            "summary": "If you don't believe in luck, do you at least believe&hellip;",
-            "content_html": "<p>If you don't believe in luck, do you at least believe in karma?</p>\n<p>What goes aroundeth comes aroundeth?</p>\n<p>I had an old friend who would gleefully shout, \"KARMA!!!\", when something bad happened to people who were less than good.</p>\n<p>I believe in karma.</p>\n<p>I believe good things happen to good people.</p>\n<p>But I also believe in chance.</p>\n<p>In random.</p>\n<p>Can you believe in both?</p>\n<p>Probably not reasonably.</p>\n<p>But I'm not reasonable.</p>\n<p>Within reason.</p>\n<p>So life to me is some proportion of preordained and postordained.</p>\n<p>Some parts are destiny.</p>\n<p>Some just a roll of the dice.</p>\n<p>It's a convenient way to look at life.</p>\n<p>A simple way.</p>\n<p>If you want it to be.</p>\n<p>Complicated if you want it to be.</p>\n<p>I prefer simple.</p>\n<p>The idea being we all get what we deserve.</p>\n<p>We all pay the piper.</p>\n<p>What is that to you?</p>\n<p>What do you think that means?</p>\n<p>What do you deserve?</p>\n<p>How will you pay?</p>\n<p>The good news is, you're in a good enough place that you're reading this wissmart.</p>\n<p>The bad news is, you're in a good enough place that you're reading this?</p>\n<p>Be good.</p>\n<p>Be bad.</p>\n<p>Never evil.</p>\n<p>Know the difference.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-10T12:07:37-05:00",
-            "date_modified": "2026-12-10T12:08:40-05:00"
         }
     ]
 }
