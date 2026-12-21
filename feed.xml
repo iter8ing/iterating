@@ -3,12 +3,36 @@
     <title>Iterating</title>
     <link href="https://iterating.com/feed.xml" rel="self" />
     <link href="https://iterating.com" />
-    <updated>2026-12-20T17:37:14-05:00</updated>
+    <updated>2026-12-21T12:53:26-05:00</updated>
     <author>
         <name>𖤂</name>
     </author>
     <id>https://iterating.com</id>
 
+    <entry>
+        <title>Generally Speaking</title>
+        <author>
+            <name>𖤂</name>
+        </author>
+        <link href="https://iterating.com/generally-speaking/"/>
+        <id>https://iterating.com/generally-speaking/</id>
+
+        <updated>2026-12-21T12:53:26-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    "Well I think a great strategy for the great mass of&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <blockquote>
+<p>"Well I think a great strategy for the great mass of humanity is to specialize. Nobody wants to go to a doctor that's half proctologist and half dentist."</p>
+<p>Charlie Munger</p>
+</blockquote>
+<p>He did not consider himself a specialist.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Love, Me</title>
         <author>
@@ -459,45 +483,6 @@
 </blockquote>
 <p>Don't become a boxer.</p>
 <p> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Self Be True</title>
-        <author>
-            <name>𖤂</name>
-        </author>
-        <link href="https://iterating.com/self-be-true/"/>
-        <id>https://iterating.com/self-be-true/</id>
-
-        <updated>2026-12-12T10:58:07-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    I don't know. One second, you're living your life. Next, you're&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I don't know.</p>
-<p>One second, you're living your life.</p>
-<p>Next, you're not.</p>
-<p>Isn't that crazy?</p>
-<p>It's crazy.</p>
-<p>When I went through what I went through, it mercifully gave me a chance to say goodbye.</p>
-<p>I didn't often take it, but I tried.</p>
-<p>I thought that was so not wonderful but gracious maybe to say what you had to say before you went.</p>
-<p>Now I'm not saying goodbye here but let's face it folks, the musings have lacked my oomph lately.</p>
-<p>Oomph light.</p>
-<p>So I might take a step away.</p>
-<p>Or I might write three times as much.</p>
-<p>Hard to say.</p>
-<p>But I do want to tell you thank you.</p>
-<p>For finding, reading, and sticking around.</p>
-<p>You didn't have to do that.</p>
-<p>And I am still not sure why you did.</p>
-<p>But I raise my glass of water to you.</p>
-<p>Whoever you are.</p>
-<p>🥛</p>
             ]]>
         </content>
     </entry>
