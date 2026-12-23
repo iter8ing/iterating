@@ -3,12 +3,54 @@
     <title>Iterating</title>
     <link href="https://iterating.com/feed.xml" rel="self" />
     <link href="https://iterating.com" />
-    <updated>2026-12-22T15:42:47-05:00</updated>
+    <updated>2026-12-23T14:26:48-05:00</updated>
     <author>
         <name>𖤂</name>
     </author>
     <id>https://iterating.com</id>
 
+    <entry>
+        <title>Superfly</title>
+        <author>
+            <name>𖤂</name>
+        </author>
+        <link href="https://iterating.com/superfly/"/>
+        <id>https://iterating.com/superfly/</id>
+
+        <updated>2026-12-23T14:26:48-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    If you could fly, would you? I don't mean airplanes. I&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>If you could fly, would you?</p>
+<p>I don't mean airplanes.</p>
+<p>I mean you.</p>
+<p>And would the general world be okay with a person who could fly?</p>
+<p>Would you be a hero?</p>
+<p>Or would they oof you?</p>
+<p>How far would you go?</p>
+<p>Kansas?</p>
+<p>Antartica?</p>
+<p>Alpha Centauri?</p>
+<p>Me?</p>
+<p>I'm staying right here.</p>
+<p>Maybe deliver packages for the people.</p>
+<p>How many of you can fly?</p>
+<p>We were promised jet packs.</p>
+<p>Truth be told, I'm a ground guy.</p>
+<p>Someday, I'd like to go starfaring.</p>
+<p>But right now, I'm grounded.</p>
+<p>In the shop.</p>
+<p>Lots of stuff to work on these last few days of 2026.</p>
+<p>These jet packs aren't going to design themselves.</p>
+<p>Yet.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Luck Of The Americans</title>
         <author>
@@ -408,42 +450,6 @@
 <p>Is your steel cage angled in or out?</p>
 <p>|||||</p>
 <p> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Two Kansas Cities, Right Next To Each Other</title>
-        <author>
-            <name>𖤂</name>
-        </author>
-        <link href="https://iterating.com/two-kansas-cities-right-next-to-each-other/"/>
-        <id>https://iterating.com/two-kansas-cities-right-next-to-each-other/</id>
-
-        <updated>2026-12-14T11:30:35-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    What's the capital of Kansas? Topeka. Topeka, Kansas. Did you know&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>What's the capital of Kansas?</p>
-<p>Topeka.</p>
-<p>Topeka, Kansas.</p>
-<p>Did you know that?</p>
-<p>Before I told you.</p>
-<p>C'mon.</p>
-<p>Don't lie.</p>
-<p>You knew Topeka?</p>
-<p>Impressive.</p>
-<p>I had to look it up.</p>
-<p>Probably knew it years ago.</p>
-<p>When I thought such things mattered.</p>
-<p><em>Memorization.</em></p>
-<p>They do, they really do matter, just not for a good grade.</p>
-<p>For general knowledge.</p>
-<p>The capital city of Kansas is Topeka.</p>
-<p>And people say you get nothing out of a musings column.</p>
             ]]>
         </content>
     </entry>

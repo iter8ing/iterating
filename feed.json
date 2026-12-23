@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/superfly/",
+            "url": "https://iterating.com/superfly/",
+            "title": "Superfly",
+            "summary": "If you could fly, would you? I don't mean airplanes. I&hellip;",
+            "content_html": "<p>If you could fly, would you?</p>\n<p>I don't mean airplanes.</p>\n<p>I mean you.</p>\n<p>And would the general world be okay with a person who could fly?</p>\n<p>Would you be a hero?</p>\n<p>Or would they oof you?</p>\n<p>How far would you go?</p>\n<p>Kansas?</p>\n<p>Antartica?</p>\n<p>Alpha Centauri?</p>\n<p>Me?</p>\n<p>I'm staying right here.</p>\n<p>Maybe deliver packages for the people.</p>\n<p>How many of you can fly?</p>\n<p>We were promised jet packs.</p>\n<p>Truth be told, I'm a ground guy.</p>\n<p>Someday, I'd like to go starfaring.</p>\n<p>But right now, I'm grounded.</p>\n<p>In the shop.</p>\n<p>Lots of stuff to work on these last few days of 2026.</p>\n<p>These jet packs aren't going to design themselves.</p>\n<p>Yet.</p>\n<p> </p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-23T14:26:48-05:00",
+            "date_modified": "2026-12-23T14:26:48-05:00"
+        },
+        {
             "id": "https://iterating.com/luck-of-the-americans/",
             "url": "https://iterating.com/luck-of-the-americans/",
             "title": "Luck Of The Americans",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-15T13:15:00-05:00",
             "date_modified": "2026-12-15T13:16:57-05:00"
-        },
-        {
-            "id": "https://iterating.com/two-kansas-cities-right-next-to-each-other/",
-            "url": "https://iterating.com/two-kansas-cities-right-next-to-each-other/",
-            "title": "Two Kansas Cities, Right Next To Each Other",
-            "summary": "What's the capital of Kansas? Topeka. Topeka, Kansas. Did you know&hellip;",
-            "content_html": "<p>What's the capital of Kansas?</p>\n<p>Topeka.</p>\n<p>Topeka, Kansas.</p>\n<p>Did you know that?</p>\n<p>Before I told you.</p>\n<p>C'mon.</p>\n<p>Don't lie.</p>\n<p>You knew Topeka?</p>\n<p>Impressive.</p>\n<p>I had to look it up.</p>\n<p>Probably knew it years ago.</p>\n<p>When I thought such things mattered.</p>\n<p><em>Memorization.</em></p>\n<p>They do, they really do matter, just not for a good grade.</p>\n<p>For general knowledge.</p>\n<p>The capital city of Kansas is Topeka.</p>\n<p>And people say you get nothing out of a musings column.</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-14T11:30:35-05:00",
-            "date_modified": "2026-12-14T11:30:35-05:00"
         }
     ]
 }
