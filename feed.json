@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/10000-pitches-10000-runs/",
+            "url": "https://iterating.com/10000-pitches-10000-runs/",
+            "title": "10,000 Pitches; 10,000 Runs",
+            "summary": "It's December. Christmas Eve. So let's talk baseball. Kinda. Two of&hellip;",
+            "content_html": "<p>It's December.</p>\n<p>Christmas Eve.</p>\n<p>So let's talk baseball.</p>\n<p>Kinda.</p>\n<p>Two of my favorite pieces of business advice incorporate baseball as the frame of the wisdom.</p>\n<p>The first is one I learned from the guy who made a bet on himself and opened up a bookstore.</p>\n<p>He said that in baseball, the most runs you can get in one at-bat is four.</p>\n<p>A grand slam.</p>\n<p>But that in business, you can sometimes step up and hit one that gets you a thousand.</p>\n<p>There are no run limits.</p>\n<p>The other advice is from Warren Buffett.</p>\n<p>He says in baseball, you can strikeout without taking a swing.</p>\n<p>But in business, you can take as many strikes as you want, and still be up there.</p>\n<p>You can wait for your pitch.</p>\n<p>Forever, if you want.</p>\n<p>Within reason.</p>\n<p>Two pieces of advice wrapped up nicely in the American national pastime.</p>\n<p>So two things:</p>\n<p>Wait for what's waiting for.</p>\n<p>And swing from your arse when you find it.</p>\n<p>⚾</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-24T14:40:21-05:00",
+            "date_modified": "2026-12-24T14:40:21-05:00"
+        },
+        {
             "id": "https://iterating.com/superfly/",
             "url": "https://iterating.com/superfly/",
             "title": "Superfly",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-16T15:44:45-05:00",
             "date_modified": "2026-12-16T15:47:13-05:00"
-        },
-        {
-            "id": "https://iterating.com/heavy-metal/",
-            "url": "https://iterating.com/heavy-metal/",
-            "title": "Heavy Metal",
-            "summary": "Listen. Main eventing Madison Square Garden. Steel cage match. I'm on&hellip;",
-            "content_html": "<p>Listen.</p>\n<p>Main eventing Madison Square Garden.</p>\n<p>Steel cage match.</p>\n<p>I'm on the top of the cage, a la, Superfly.</p>\n<p>🤟</p>\n<p>Ready to fly.</p>\n<p>But I decide to just climb down outside the cage.</p>\n<p>To a mixed reaction.</p>\n<p><em>Boo!</em></p>\n<p>Exiting the cage was a way to win back in the day.</p>\n<p>But it's not anymore.</p>\n<p>I don't think.</p>\n<p>You gotta win <em>in</em> the steel cage.</p>\n<p>The steel cage is the great equalizer.</p>\n<p>It makes the fight fair.</p>\n<p>Nowhere to run for those inside.</p>\n<p>No outside interference.</p>\n<p>Usually reserved for the final match of the feud.</p>\n<p>The way to end it.</p>\n<p>The Octagon is also a steel cage.</p>\n<p>The mind.</p>\n<p>The body.</p>\n<p>Did you know:</p>\n<p>That if the barbed wire fence points outwards at the top, it's meant to keep people out.</p>\n<p>If it's angled inward, it's meant to keep people in.</p>\n<p>Prisons, angled in.</p>\n<p>Top secret stuff, angled out.</p>\n<p>Is your steel cage angled in or out?</p>\n<p>|||||</p>\n<p> </p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-15T13:15:00-05:00",
-            "date_modified": "2026-12-15T13:16:57-05:00"
         }
     ]
 }
