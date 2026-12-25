@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/peace-on-earth/",
+            "url": "https://iterating.com/peace-on-earth/",
+            "title": "Peace On Earth",
+            "summary": "Hey. Merry Christmas. One of the best Christmas songs ever made&hellip;",
+            "content_html": "<p>Hey.</p>\n<p>Merry Christmas.</p>\n<p>One of the best Christmas songs ever made was when Bing Crosby and David Bowie sing \"Little Drummer Boy.\"</p>\n<p>Back when MTV was the sheet.</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-25T16:47:36-05:00",
+            "date_modified": "2026-12-25T16:47:36-05:00"
+        },
+        {
             "id": "https://iterating.com/waiting-for-the-right-pitch/",
             "url": "https://iterating.com/waiting-for-the-right-pitch/",
             "title": "Waiting For The Right Pitch",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-17T13:10:33-05:00",
             "date_modified": "2026-12-17T13:17:22-05:00"
-        },
-        {
-            "id": "https://iterating.com/save-the-cat/",
-            "url": "https://iterating.com/save-the-cat/",
-            "title": "Save The Cat",
-            "summary": "Sit down. Close your eyes. Keep them closed. Oh wait. Open&hellip;",
-            "content_html": "<p>Sit down.</p>\n<p>Close your eyes.</p>\n<p>Keep them closed.</p>\n<p>Oh wait.</p>\n<p>Open them and read this.</p>\n<p>OPEN THEM!</p>\n<p>Ah crap.</p>\n<p>Whenever you decide to reopen your eyes, I want you to close them again but only after reading all this.</p>\n<p>When you close them, send someone you love your love.</p>\n<p>May they be next to you <em>(what a blessing) </em>or far away.</p>\n<p>Send loving thoughts to them.</p>\n<p>I have this strange feeling they'll feel it.</p>\n<p>Now, whether they will get goosebumps or shudder, kinda up to your dynamic with said persons.</p>\n<p>Keep your eyes open for now.</p>\n<p>And think on who you'll send some love to.</p>\n<p>I hope your list is reasonable.</p>\n<p>But if you want to send love to Macho Man Randy Savage, do it.</p>\n<p><em>Ooooooh Yeeeaaah.</em></p>\n<p>And if they still walk this earth.</p>\n<p>If they're still on this timeline.</p>\n<p>Count your lucky stars.</p>\n<p>Do you have lucky stars?</p>\n<p>What are they?</p>\n<p>I want.</p>\n<p>✨</p>\n<p>People sometimes reject thoughts and prayers as some sort of throwaway comment.</p>\n<p>But not me.</p>\n<p>I would cherish them.</p>\n<p>Because I think it's the most powerful thing you can do.</p>\n<p>If you do it from the heart.</p>\n<p>So send it.</p>\n<p>Every once in a while or every day.</p>\n<p>Up to you.</p>\n<p>🤩</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-16T15:44:45-05:00",
-            "date_modified": "2026-12-16T15:47:13-05:00"
         }
     ]
 }
