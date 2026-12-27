@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/requited/",
+            "url": "https://iterating.com/requited/",
+            "title": "Requited",
+            "summary": "To be loved and to love. Does it get any better&hellip;",
+            "content_html": "<p>To be loved and to love.</p>\n<p>Does it get any better than that?</p>\n<p>I don't think so.</p>\n<p>Especially when the people who love you are the people you love.</p>\n<p>In this day and age, and I'm as guilty as anyone, we can \"love\" things that are just things.</p>\n<p>But what is the point?</p>\n<p>It can't love you back.</p>\n<p>At least not yet.</p>\n<p>I love that 2026 is almost over.</p>\n<p>I loved 2026.</p>\n<p><em>For the most part.</em></p>\n<p>If years could teach, this one has been most instructive.</p>\n<p>May the people you love, love you back.</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-27T18:15:51-05:00",
+            "date_modified": "2026-12-27T18:15:51-05:00"
+        },
+        {
             "id": "https://iterating.com/nut-punch/",
             "url": "https://iterating.com/nut-punch/",
             "title": "Nut Punch",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-19T22:08:49-05:00",
             "date_modified": "2026-12-19T22:16:14-05:00"
-        },
-        {
-            "id": "https://iterating.com/dancing-in-the-dark/",
-            "url": "https://iterating.com/dancing-in-the-dark/",
-            "title": "Dancing In The Dark",
-            "summary": "I don't know what to write about today. So I will&hellip;",
-            "content_html": "<p>I don't know what to write about today.</p>\n<p>So I will tell you a story.</p>\n<p>It's just that I don't know which story to tell.</p>\n<p>Should it be a happy story?</p>\n<p>Or a sad one?</p>\n<p>Or somewhere in between?</p>\n<p>Should it be true?</p>\n<p>Or made up?</p>\n<p>Or somewhere in between?</p>\n<p>Should it be fantastic?</p>\n<p>Full of impossible things?</p>\n<p>Or just mundane?</p>\n<p>Full of everyday things?</p>\n<p>Of course, this is the story of us.</p>\n<p>You and me.</p>\n<p>Remember when you used to believe in something?</p>\n<p>I hope you can because you still do.</p>\n<p>Do you know that some atheists pray?</p>\n<p>Imagine where life put them to do so.</p>\n<p>Do you pray in only good times?</p>\n<p>Or in only bad?</p>\n<p>Do you pray at all?</p>\n<p>I bet, if you kept describing yourself and your past, you could narrow it down to one.</p>\n<p>To just you.</p>\n<p>Who has lived like you.</p>\n<p>Sure, there'd be a lot of overlaps with others, but if you keep telling, there'd be a point where your story is truly unique.</p>\n<p>One of one.</p>\n<p>So that's my story.</p>\n<p>And I'm sticking to it.</p>\n<p> </p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-18T13:00:45-05:00",
-            "date_modified": "2026-12-18T13:00:45-05:00"
         }
     ]
 }
