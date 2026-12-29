@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/i-know-now-why-you-cry/",
+            "url": "https://iterating.com/i-know-now-why-you-cry/",
+            "title": "I Know Now Why You Cry",
+            "summary": "Three days until 2027. Writing 2026 always felt weird. Like living&hellip;",
+            "content_html": "<p>Three days until 2027.</p>\n<p>Writing 2026 always felt weird.</p>\n<p>Like living in the future.</p>\n<p>Now it's going to be 2027.</p>\n<p>Which sounds like the year Skynet takes over.</p>\n<p>I took a look and in the movies it happens in 1997!</p>\n<p><em>They took over 30 years ago!</em></p>\n<p>29, but who's counting?</p>\n<p>I hope you end 2026 with a tear in your eye and a smile on your face.</p>\n<p>I hope you start (and finish) 2027 the same way.</p>\n<p>Here's what I will tell you though.</p>\n<p>You think you won the big fight.</p>\n<p>And maybe you did.</p>\n<p>But the fight never ends.</p>\n<p>It just transforms.</p>\n<p>Getting old(ish).</p>\n<p>What an honor.</p>\n<p>But with it comes a price.</p>\n<p>And a fight.</p>\n<p>Fights.</p>\n<p>Lots of them.</p>\n<p>You ready?</p>\n<p><em>Human becomes self-aware on December 29, 2026.</em></p>\n<p>[Plays Terminator 2 theme song, which still gets me going, ready to take on the world. Within reason.]</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-29T13:50:42-05:00",
+            "date_modified": "2026-12-29T13:50:42-05:00"
+        },
+        {
             "id": "https://iterating.com/two-flat-forty/",
             "url": "https://iterating.com/two-flat-forty/",
             "title": "Two Flat Forty",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-21T12:53:26-05:00",
             "date_modified": "2026-12-21T12:57:11-05:00"
-        },
-        {
-            "id": "https://iterating.com/love-me/",
-            "url": "https://iterating.com/love-me/",
-            "title": "Love, Me",
-            "summary": "Are you living a normal life? What's a normal life? Yeah,&hellip;",
-            "content_html": "<p>Are you living a normal life?</p>\n<p><em>What's a normal life?</em></p>\n<p>Yeah, what's that look like?</p>\n<p>\"Normal.\"</p>\n<p>I don't think I'd want a normal life.</p>\n<p>Which means, oddly, that I want an abnormal life.</p>\n<p>And an abnormal life is not normal.</p>\n<p>It's not all roses.</p>\n<p>There are thorns.</p>\n<p>I suppose a normal life has flowers, too.</p>\n<p>As you go through your life, you will remember the strangest things.</p>\n<p>And forget some of the best.</p>\n<p>Isn't that weird?</p>\n<p>You will look back and recognize how many people helped you.</p>\n<p><em>I hope.</em></p>\n<p>How many people had your back.</p>\n<p><em>I pray.</em></p>\n<p>How many people loved you.</p>\n<p><em>Still do.</em></p>\n<p>I don't think there's a normal anymore.</p>\n<p>Everything is a stance on some position.</p>\n<p>Some people will cheer your way of life.</p>\n<p>Others will boo.</p>\n<p>Same as it ever was, I suppose.</p>\n<p>But we all knew what normal was supposed to be.</p>\n<p>Maybe it's because I'm old(ish).</p>\n<p>I'm not doing the macarena.</p>\n<p>Or whatever today's equivalent is.</p>\n<p>What kind of life do you live?</p>\n<p>What kind do you want to live?</p>\n<p>And how do you get from here to there?</p>\n<p>And so, I bid you adieu.</p>\n<p>For now.</p>\n<p>And salute those of us willing to be a bit <em>different</em>.</p>\n<p>🌷</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-20T17:37:14-05:00",
-            "date_modified": "2026-12-20T17:37:14-05:00"
         }
     ]
 }
