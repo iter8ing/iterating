@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/tougher-than-leather/",
+            "url": "https://iterating.com/tougher-than-leather/",
+            "title": "Tougher Than Leather",
+            "summary": "It's the day before the day before. Penultimate. Eve of eve.",
+            "content_html": "<p>It's the day before the day before.</p>\n<p>Penultimate.</p>\n<p>Eve of eve.</p>\n<p>I look back upon my life and realize it wasn't all sunshine and rainbows.</p>\n<p>But a lot of it was.</p>\n<p>A lot of it is.</p>\n<p>I want to tip my headphones to those of you out there who are tough.</p>\n<p><em>As nails.</em></p>\n<p>I just don't mean physical toughness.</p>\n<p>I mean mental toughness.</p>\n<p>Mental muscles are so much more impressive than physical.</p>\n<p><em>Nice attitude.</em></p>\n<p>I want to stand on my chair (I won't, I'd probably fall) and give some of you a standing (on a chair) ovation.</p>\n<p>Because you're tough.</p>\n<p>You might be fighting for your life (I hope not) or you might be fighting to get through your day to day.</p>\n<p>Bracing yourself to go to the local grocery store and back.</p>\n<p><em>It's very hard for some.</em></p>\n<p>Toughness.</p>\n<p>Everyday toughness.</p>\n<p>And rise to the occasion toughness.</p>\n<p>Getting through the day toughness.</p>\n<p>And fighting for your life toughness.</p>\n<p>I could be tougher.</p>\n<p>And your toughness inspires me.</p>\n<p>To be tougher.</p>\n<p>Nap time!</p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-30T14:41:08-05:00",
+            "date_modified": "2026-12-30T14:41:08-05:00"
+        },
+        {
             "id": "https://iterating.com/i-know-now-why-you-cry/",
             "url": "https://iterating.com/i-know-now-why-you-cry/",
             "title": "I Know Now Why You Cry",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-21T16:50:23-05:00",
             "date_modified": "2026-12-21T16:50:23-05:00"
-        },
-        {
-            "id": "https://iterating.com/generally-speaking/",
-            "url": "https://iterating.com/generally-speaking/",
-            "title": "Generally Speaking",
-            "summary": "\"Well I think a great strategy for the great mass of&hellip;",
-            "content_html": "<blockquote>\n<p>\"Well I think a great strategy for the great mass of humanity is to specialize. Nobody wants to go to a doctor that's half proctologist and half dentist.\"</p>\n<p>Charlie Munger</p>\n</blockquote>\n<p>He did not consider himself a specialist.</p>\n<p><em>From the rooter to the tooter.</em></p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-21T12:53:26-05:00",
-            "date_modified": "2026-12-21T12:57:11-05:00"
         }
     ]
 }
