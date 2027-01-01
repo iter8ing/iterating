@@ -3,12 +3,41 @@
     <title>Iterating</title>
     <link href="https://iterating.com/feed.xml" rel="self" />
     <link href="https://iterating.com" />
-    <updated>2026-12-30T15:48:45-05:00</updated>
+    <updated>2026-12-31T21:42:16-05:00</updated>
     <author>
         <name>𖤂</name>
     </author>
     <id>https://iterating.com</id>
 
+    <entry>
+        <title>Turtles Beat Rabbits, I Think</title>
+        <author>
+            <name>𖤂</name>
+        </author>
+        <link href="https://iterating.com/turtles-beat-rabbits-i-think/"/>
+        <id>https://iterating.com/turtles-beat-rabbits-i-think/</id>
+
+        <updated>2026-12-31T21:42:16-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Y'all partying tonight? I ain't even going to watch the apple&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Y'all partying tonight?</p>
+<p>I ain't even going to watch the apple drop.</p>
+<p>Or whatever drops.</p>
+<p>I'm (getting) old(ish).</p>
+<p>Board games.</p>
+<p>Snuggles.</p>
+<p>Good home cooking.</p>
+<p>Vision quest for 2027 and beyond.</p>
+<p>See you next year!</p>
+<p><em>Never gets old(ish).</em></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Tougher Than Leather</title>
         <author>
@@ -352,37 +381,6 @@
 <p>Within reason.</p>
 <p>Best of luck.</p>
 <p>🍀</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Winter Is The Best Named Season</title>
-        <author>
-            <name>𖤂</name>
-        </author>
-        <link href="https://iterating.com/winter-is-the-best-named-season/"/>
-        <id>https://iterating.com/winter-is-the-best-named-season/</id>
-
-        <updated>2026-12-21T16:50:23-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    I want to write better. Or at least write better musings.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I want to write better.</p>
-<p>Or at least write better musings.</p>
-<p>But I'm in a rut.</p>
-<p>Call it the end of the year rut.</p>
-<p>I'm just so thankful that this is the shortest day of the year.</p>
-<p>And it only grows longer from here on out.</p>
-<p>Within reason.</p>
-<p>Cycles.</p>
-<p>I've grown to love the seasons.</p>
-<p>Even this one.</p>
-<p>Hibernation season.</p>
-<p>🧸</p>
             ]]>
         </content>
     </entry>

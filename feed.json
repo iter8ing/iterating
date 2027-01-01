@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://iterating.com/turtles-beat-rabbits-i-think/",
+            "url": "https://iterating.com/turtles-beat-rabbits-i-think/",
+            "title": "Turtles Beat Rabbits, I Think",
+            "summary": "Y'all partying tonight? I ain't even going to watch the apple&hellip;",
+            "content_html": "<p>Y'all partying tonight?</p>\n<p>I ain't even going to watch the apple drop.</p>\n<p>Or whatever drops.</p>\n<p>I'm (getting) old(ish).</p>\n<p>Board games.</p>\n<p>Snuggles.</p>\n<p>Good home cooking.</p>\n<p>Vision quest for 2027 and beyond.</p>\n<p>See you next year!</p>\n<p><em>Never gets old(ish).</em></p>",
+            "author": {
+                "name": "𖤂"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-31T21:42:16-05:00",
+            "date_modified": "2026-12-31T21:42:16-05:00"
+        },
+        {
             "id": "https://iterating.com/tougher-than-leather/",
             "url": "https://iterating.com/tougher-than-leather/",
             "title": "Tougher Than Leather",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-12-22T15:41:14-05:00",
             "date_modified": "2026-12-22T15:42:47-05:00"
-        },
-        {
-            "id": "https://iterating.com/winter-is-the-best-named-season/",
-            "url": "https://iterating.com/winter-is-the-best-named-season/",
-            "title": "Winter Is The Best Named Season",
-            "summary": "I want to write better. Or at least write better musings.",
-            "content_html": "<p>I want to write better.</p>\n<p>Or at least write better musings.</p>\n<p>But I'm in a rut.</p>\n<p>Call it the end of the year rut.</p>\n<p>I'm just so thankful that this is the shortest day of the year.</p>\n<p>And it only grows longer from here on out.</p>\n<p>Within reason.</p>\n<p>Cycles.</p>\n<p>I've grown to love the seasons.</p>\n<p>Even this one.</p>\n<p>Hibernation season.</p>\n<p>🧸</p>",
-            "author": {
-                "name": "𖤂"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-21T16:50:23-05:00",
-            "date_modified": "2026-12-21T16:50:23-05:00"
         }
     ]
 }
